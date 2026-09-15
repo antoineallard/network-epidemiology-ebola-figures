@@ -1,0 +1,78 @@
+- id: mers_2013
+  name: MERS
+  R0: 0.47
+  R0-min: 0.29
+  R0-max: 0.80
+  k: 0.26
+  k-min: 0.09
+  k-max: 1.24
+
+- id: sars_2003
+  name: SARS (2003)
+  R0: 1.63
+  R0-min: 0.54
+  R0-max: 2.65
+  k: 0.16
+  k-min: 0.11
+  k-max: 0.64
+
+- id: smallpox_europe
+  name: smallpox
+  R0: 3.19
+  R0-min: 1.66
+  R0-max: 4.62
+  k: 0.37
+  k-min: 0.26
+  k-max: 0.69
+
+- id: influenza_baltimore_1918
+  name: Influenza (1918)
+  R0: 1.77
+  R0-min: 1.61
+  R0-max: 1.95
+  k: 0.94
+  k-min: 0.59
+  k-max: 1.72
+
+- id: influenza_italy_2009
+  name: Influenza (2009)
+  R0: 1.321
+  R0-min: 1.299
+  R0-max: 1.343
+  k: 8.092
+  k-min: 5.170
+  k-max: 11.794
+
+- id: covid_wuhan_2020
+  name: COVID (2020)
+  R0: 2.5
+  R0-min: 1.4
+  R0-max: 12
+  k: 0.1
+  k-min: 0.04
+  k-max: 1
+
+- id: ebola_sierra_leone_2014_2016
+  name: EVD (2014)
+  R0: 1.15
+  k: 0.0358
+
+- id: bdbv_drc_2026
+  name: BVD (2026)
+  R0: 1.26
+  k: 0.018
+
+- id: nipah_virus_bangladesh_and_india_2001_2026
+  name: NiV
+  R0: 0.46
+  k: 0.07
+
+- id: lassa_fever
+  name: Lassa
+  R0: 1.27
+  k: 0.0517
+
+- id: marburg
+  name: MVD
+  R0: 0.81
+  k: 0.59
