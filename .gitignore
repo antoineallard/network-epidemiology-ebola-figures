@@ -1,5 +1,10 @@
 **/.DS_Store
 
+supp-figures-abc-sensitivity-analysis/old-plot-supp-figures-abc-sensitivity-analysis.ipynb
+
+figure4/Figure4.pdf
+figure4/Figure4.png
+
 Figure*_v*.pdf
 Figure*_v*.png
 
@@ -133,4 +138,3 @@ dmypy.json
 
 # Pyre type checker
 .pyre/
-supp-figures-abc-sensitivity-analysis/old-plot-supp-figures-abc-sensitivity-analysis.ipynb

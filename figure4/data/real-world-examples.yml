@@ -59,8 +59,8 @@
 
 - id: bdbv_drc_2026
   name: BVD (2026)
-  R0: 1.26
-  k: 0.018
+  R0: 1.20
+  k: 0.0144
 
 - id: nipah_virus_bangladesh_and_india_2001_2026
   name: NiV
