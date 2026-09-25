@@ -54,13 +54,13 @@
 
 - id: ebola_sierra_leone_2014_2016
   name: EVD (2014)
-  R0: 1.15
-  k: 0.0358
+  R0: 1.12
+  k: 0.0328
 
 - id: bdbv_drc_2026
   name: BVD (2026)
-  R0: 1.20
-  k: 0.0144
+  R0: 1.18
+  k: 0.0136
 
 - id: nipah_virus_bangladesh_and_india_2001_2026
   name: NiV
